@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Ilustrasi Proyek Otomotif dan CAN-Bus Telemetry">
+  <defs>
+    <radialGradient id="autoBg" cx="50%" cy="48%" r="72%">
+      <stop offset="0%" stop-color="#132b54" />
+      <stop offset="60%" stop-color="#060f22" />
+      <stop offset="100%" stop-color="#02050c" />
+    </radialGradient>
+    <linearGradient id="carLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.2" />
+    </linearGradient>
+    <filter id="glowAuto" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#autoBg)" />
+
+  <!-- Perspective Horizon Grid -->
+  <g stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1">
+    <line x1="40" y1="355" x2="760" y2="355" />
+    <line x1="80" y1="385" x2="720" y2="385" />
+    <line x1="200" y1="325" x2="600" y2="325" />
+  </g>
+
+  <!-- Sleek Minimalist Automotive Silhouette -->
+  <path d="M 130 315 L 182 262 C 235 212, 320 194, 435 196 C 510 198, 575 224, 628 258 L 672 280 C 686 288, 690 306, 675 316 L 130 315 Z"
+        fill="rgba(10, 22, 48, 0.72)" stroke="url(#carLine)" stroke-width="2.5" filter="url(#glowAuto)" />
+
+  <!-- Wheels -->
+  <circle cx="242" cy="318" r="38" fill="#050b18" stroke="#38bdf8" stroke-width="2" />
+  <circle cx="242" cy="318" r="18" fill="none" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1.5" />
+  <circle cx="566" cy="318" r="38" fill="#050b18" stroke="#38bdf8" stroke-width="2" />
+  <circle cx="566" cy="318" r="18" fill="none" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1.5" />
+
+  <!-- CAN-Bus Telemetry HUD Boxes -->
+  <g transform="translate(56, 54)">
+    <rect width="218" height="74" rx="12" fill="rgba(4,10,24,0.82)" stroke="#38bdf8" stroke-opacity="0.32" />
+    <text x="16" y="28" fill="#38bdf8" font-family="monospace" font-size="11">CAN-BUS ID: 0x7DF</text>
+    <text x="16" y="50" fill="#cbd5e1" font-family="monospace" font-size="11">OBD-II TELEMETRY: 500 kbps</text>
+  </g>
+
+  <g transform="translate(526, 54)">
+    <rect width="218" height="74" rx="12" fill="rgba(4,10,24,0.82)" stroke="#10b981" stroke-opacity="0.32" />
+    <text x="16" y="28" fill="#6ee7b7" font-family="monospace" font-size="11">ECU DIAGNOSTICS: OK</text>
+    <text x="16" y="50" fill="#cbd5e1" font-family="monospace" font-size="11">BATTERY: 12.8V · TEMP: 84°C</text>
+  </g>
+
+  <!-- Telemetry Waveform -->
+  <path d="M 56 442 L 180 442 L 200 416 L 220 462 L 242 426 L 262 442 L 540 442 L 560 420 L 580 458 L 600 430 L 620 442 L 744 442"
+        fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" />
+</svg>

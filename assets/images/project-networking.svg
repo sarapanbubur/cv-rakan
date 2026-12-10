@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Ilustrasi Proyek Networking dan Telekomunikasi">
+  <defs>
+    <radialGradient id="netBg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#11274e" />
+      <stop offset="60%" stop-color="#060f22" />
+      <stop offset="100%" stop-color="#02050c" />
+    </radialGradient>
+    <linearGradient id="fiberLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.2" />
+    </linearGradient>
+    <filter id="glowNet" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <pattern id="gridNet" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-opacity="0.06" />
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#netBg)" />
+  <rect width="800" height="500" fill="url(#gridNet)" />
+
+  <!-- Mesh Links -->
+  <g stroke="url(#fiberLine)" stroke-width="2" fill="none">
+    <path d="M 140 160 C 240 160, 290 250, 400 250" />
+    <path d="M 140 340 C 240 340, 290 250, 400 250" />
+    <path d="M 400 250 C 510 250, 560 145, 660 145" />
+    <path d="M 400 250 C 510 250, 560 250, 660 250" />
+    <path d="M 400 250 C 510 250, 560 355, 660 355" />
+    <path d="M 140 160 L 140 340" stroke-dasharray="5 5" stroke-opacity="0.45" />
+  </g>
+
+  <!-- Central Core Router / SD-WAN Controller -->
+  <g transform="translate(335, 190)">
+    <rect width="130" height="120" rx="18" fill="#071226" stroke="#38bdf8" stroke-width="1.8" filter="url(#glowNet)" />
+    <rect x="14" y="18" width="102" height="16" rx="4" fill="#0d1e3d" stroke="#38bdf8" stroke-opacity="0.35" />
+    <rect x="14" y="44" width="102" height="16" rx="4" fill="#0d1e3d" stroke="#38bdf8" stroke-opacity="0.35" />
+    <rect x="14" y="70" width="102" height="16" rx="4" fill="#0d1e3d" stroke="#38bdf8" stroke-opacity="0.35" />
+    <circle cx="26" cy="26" r="3" fill="#10b981" />
+    <circle cx="26" cy="52" r="3" fill="#38bdf8" />
+    <circle cx="26" cy="78" r="3" fill="#38bdf8" />
+    <text x="65" y="106" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="11">CORE-BGP-01</text>
+  </g>
+
+  <!-- Edge Nodes Left -->
+  <g transform="translate(86, 130)">
+    <rect width="84" height="60" rx="12" fill="#08142b" stroke="#3b82f6" stroke-width="1.5" />
+    <circle cx="22" cy="24" r="4" fill="#38bdf8" />
+    <text x="42" y="46" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">ISP-A</text>
+  </g>
+  <g transform="translate(86, 310)">
+    <rect width="84" height="60" rx="12" fill="#08142b" stroke="#3b82f6" stroke-width="1.5" />
+    <circle cx="22" cy="24" r="4" fill="#10b981" />
+    <text x="42" y="46" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">ISP-B</text>
+  </g>
+
+  <!-- Branch Nodes Right -->
+  <g transform="translate(626, 118)">
+    <rect width="92" height="54" rx="12" fill="#08142b" stroke="#38bdf8" stroke-opacity="0.55" />
+    <text x="46" y="31" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="10">VLAN-10 NOC</text>
+  </g>
+  <g transform="translate(626, 223)">
+    <rect width="92" height="54" rx="12" fill="#08142b" stroke="#38bdf8" stroke-opacity="0.55" />
+    <text x="46" y="31" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="10">VLAN-20 CORE</text>
+  </g>
+  <g transform="translate(626, 328)">
+    <rect width="92" height="54" rx="12" fill="#08142b" stroke="#38bdf8" stroke-opacity="0.55" />
+    <text x="46" y="31" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="10">FIBER-OLT</text>
+  </g>
+
+  <!-- Telemetry Footer -->
+  <g transform="translate(42, 434)">
+    <rect width="716" height="36" rx="8" fill="rgba(2,5,12,0.72)" stroke="#38bdf8" stroke-opacity="0.2" />
+    <text x="20" y="22" fill="#38bdf8" font-family="monospace" font-size="11">LATENCY: 1.8 ms   |   OSPF / BGP FAILOVER: ACTIVE   |   THROUGHPUT: 9.8 Gbps</text>
+  </g>
+</svg>

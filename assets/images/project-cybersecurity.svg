@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Ilustrasi Proyek Cybersecurity dan Packet Inspection">
+  <defs>
+    <radialGradient id="secBg" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#0f2347" />
+      <stop offset="58%" stop-color="#060d1f" />
+      <stop offset="100%" stop-color="#02050c" />
+    </radialGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.12" />
+    </linearGradient>
+    <filter id="glowSec" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#secBg)" />
+
+  <!-- Radar Rings -->
+  <circle cx="400" cy="235" r="185" fill="none" stroke="#38bdf8" stroke-opacity="0.1" stroke-dasharray="6 8" />
+  <circle cx="400" cy="235" r="136" fill="none" stroke="#3b82f6" stroke-opacity="0.16" />
+  <circle cx="400" cy="235" r="90" fill="none" stroke="#38bdf8" stroke-opacity="0.22" />
+
+  <!-- Packet Streams -->
+  <g stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5" fill="none">
+    <line x1="70" y1="150" x2="290" y2="210" />
+    <line x1="70" y1="235" x2="290" y2="235" />
+    <line x1="70" y1="320" x2="290" y2="260" />
+    <line x1="510" y1="210" x2="730" y2="150" />
+    <line x1="510" y1="235" x2="730" y2="235" />
+    <line x1="510" y1="260" x2="730" y2="320" />
+  </g>
+
+  <!-- Central Shield -->
+  <path d="M 400 108 L 496 146 V 238 C 496 306 450 352 400 374 C 350 352 304 306 304 238 V 146 Z"
+        fill="url(#shieldGrad)" stroke="#38bdf8" stroke-width="2" filter="url(#glowSec)" />
+  <path d="M 400 132 L 474 162 V 236 C 474 289 438 326 400 344 C 362 326 326 289 326 236 V 162 Z"
+        fill="rgba(2,5,12,0.55)" stroke="#60a5fa" stroke-opacity="0.45" />
+
+  <!-- Lock Core -->
+  <rect x="374" y="216" width="52" height="44" rx="8" fill="#0a162f" stroke="#38bdf8" stroke-width="1.8" />
+  <path d="M 384 216 V 200 A 16 16 0 0 1 416 200 V 216" fill="none" stroke="#38bdf8" stroke-width="2.2" />
+  <circle cx="400" cy="238" r="5" fill="#10b981" />
+
+  <!-- Status Panels -->
+  <g transform="translate(46, 46)">
+    <rect width="210" height="62" rx="10" fill="rgba(4,10,24,0.8)" stroke="#38bdf8" stroke-opacity="0.25" />
+    <text x="16" y="26" fill="#38bdf8" font-family="monospace" font-size="11">IDS ENGINE: SURICATA</text>
+    <text x="16" y="46" fill="#94a3b8" font-family="monospace" font-size="10">PACKETS INSPECTED: 1.4M/s</text>
+  </g>
+
+  <g transform="translate(544, 46)">
+    <rect width="210" height="62" rx="10" fill="rgba(4,10,24,0.8)" stroke="#10b981" stroke-opacity="0.3" />
+    <text x="16" y="26" fill="#6ee7b7" font-family="monospace" font-size="11">ZERO-TRUST TUNNEL</text>
+    <text x="16" y="46" fill="#94a3b8" font-family="monospace" font-size="10">TLS 1.3 + WIREGUARD OK</text>
+  </g>
+
+  <g transform="translate(46, 430)">
+    <rect width="708" height="36" rx="8" fill="rgba(2,5,12,0.75)" stroke="#38bdf8" stroke-opacity="0.2" />
+    <text x="20" y="22" fill="#38bdf8" font-family="monospace" font-size="11">ANOMALY SCORE: 0.02   |   ANOMALY BLOCKED: 142   |   FIREWALL POLICY: STRICT</text>
+  </g>
+</svg>
